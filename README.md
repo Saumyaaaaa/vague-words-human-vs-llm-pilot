@@ -8,7 +8,7 @@ Independent, non-peer-reviewed pilot study report and research data package comp
 - **Summary statistics:** Median and interquartile range (IQR) for probability items; counts and percentages for time items.
 
 ## Repository Structure
-- `paper/` — Manuscript files (`v6` `.docx` and `.pdf`)
+- `paper/` — Manuscript files (`v8` `.docx` and `.pdf`)
 - `data/` — Anonymized human survey CSV, LLM probability and time run CSVs, and `data/README.txt`
 - `prompts.md` — Exact prompts used for the LLM probability and time sessions
 - `survey_questions.md` — Survey items and wording
@@ -16,7 +16,11 @@ Independent, non-peer-reviewed pilot study report and research data package comp
 
 ## Citation & Data Availability
 - **Repository:** https://github.com/Saumyaaaaa/vague-words-human-vs-llm-pilot
-- **Zenodo DOI:** `[https://doi.org/10.5281/zenodo.25282956]`
+- **Zenodo DOI (all versions):** https://doi.org/10.5281/zenodo.25282955
+- **Cite as:** Neupane, S. (2026). *Same Words, Different Numbers? A Pilot Comparison of How People and Large Language Models Interpret Vague Probability and Time Expressions.* Zenodo. https://doi.org/10.5281/zenodo.25282955
 
-## License
-This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0). See `LICENSE` for details.
+## Copyright and License
+© 2026 Saumya Neupane. This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt it, including commercially, as long as you give appropriate credit and indicate changes. See `LICENSE` for the full text.
+
+## Notes
+This is an independent pilot study with a small, self-selected sample. It has not been peer-reviewed. Parts of the paper were drafted with AI assistance, as described in its Acknowledgment.
