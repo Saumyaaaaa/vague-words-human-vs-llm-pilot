@@ -1,0 +1,40 @@
+response_id,age_range,english_first_language,region,field,p_probably,p_likely,p_good_chance,p_maybe,p_unlikely,p_almost_certain,p_slight_chance,p_possible,q_few_apples,q_several_books,f_often_of10,f_rarely_of10,f_sometimes_of10,t_soon_friend,t_soon_teacher,t_later_colleague,t_recently,vague_wording_problem_freq,reliability_flag
+1,25-34,Yes,North America,Humanities or arts,75,85,75,50,20,95,10,50,4,8+,4,0,1,5-15 minutes,Within a day,This week,1-3 months,Rarely,retained
+2,18-24,Yes,North America,Science or tech,60,75,50,30,10,90,25,30,3,5,4,1,2,Within 5 minutes,2-3 days,Tomorrow,1-3 months,Sometimes,retained
+3,18-24,Yes,North America,Student (undecided),70,75,50,40,30,95,20,30,3,5,6,2,4,15-30 minutes,2-3 days,"No idea, maybe never",3-6 months,Very often,retained
+4,25-34,Yes,North America,Science or tech,60,75,60,40,20,90,10,50,3,4,5,1,3,5-15 minutes,2-3 days,This afternoon or evening,1-3 months,Sometimes,retained
+5,35-44,Yes,North America,Science or tech,55,75,65,35,15,99,3,25,3,4,5,0,1,5-15 minutes,2-3 days,This afternoon or evening,3-6 months,Sometimes,retained
+6,25-34,"No, but I'm fluent",Europe,,60,80,90,50,10,95,5,50,3,5,8,1,3,5-15 minutes,2-3 days,This afternoon or evening,1-3 months,Sometimes,retained
+7,25-34,Yes,North America,Humanities or arts,80,90,70,50,15,95,20,50,4,6,6,0,2,5-15 minutes,About a week,This week,3-6 months,Sometimes,retained
+8,45-54,Yes,North America,Humanities or arts,75,60,80,50,20,95,39,50,3,5,7,1,3,5-15 minutes,2-3 days,"No idea, maybe never",3-6 months,Rarely,retained
+9,25-34,Yes,Europe,Humanities or arts,70,65,75,50,30,90,20,40,4,5,6,2,3,5-15 minutes,About a week,This week,3-6 months,Sometimes,retained
+10,18-24,Yes,North America,Health,75,65,65,50,25,90,15,20,3,4,6,1,1,Within 5 minutes,2-3 days,This afternoon or evening,1-3 months,Rarely,retained
+11,18-24,Yes,Africa,Other,75,75,70,10,80,98,10,30,3,4,7,1,3,Later today,About a week,"No idea, maybe never",1-3 months,Never,retained
+12,55+,Yes,Europe,Business,70,80,80,25,10,95,10,20,4,4,6,1,3,5-15 minutes,About a week,This week,6-12 months,Very often,retained
+13,25-34,Yes,North America,Science or tech,70,80,80,50,20,10,20,60,3,4,6,0,2,5-15 minutes,About a week,This week,3-6 months,Rarely,excluded_inverted_scale
+14,,Yes,,Science or tech,60,55,75,50,30,99,30,60,3,5,6,1,1,5-15 minutes,About a week,"No idea, maybe never",1-3 months,Sometimes,retained
+15,18-24,Yes,North America,Humanities or arts,70,70,70,50,10,90,80,20,3,5,4,1,1,5-15 minutes,2-3 days,This afternoon or evening,6-12 months,Sometimes,retained
+16,18-24,No,Asia,Student (undecided),75,50,80,10,50,99,99,20,3,8+,5,1,2,5-15 minutes,About a week,"No idea, maybe never",1-3 months,Often,excluded_inverted_scale
+17,18-24,"No, but I'm fluent",Asia,Science or tech,25,50,70,20,25,55,60,45,3,4,5,2,2,5-15 minutes,2-3 days,This week,1-4 weeks,Sometimes,excluded_inverted_scale
+18,25-34,Yes,North America,Student (undecided),60,70,40,20,5,90,15,20,2,4,4,0,2,5-15 minutes,About a week,This afternoon or evening,3-6 months,Rarely,retained
+19,18-24,"No, but I'm fluent",Europe,Business,60,80,55,30,90,95,30,20,3,5,7,0,2,Within 5 minutes,2-3 days,This afternoon or evening,3-6 months,Very often,retained
+20,25-34,"No, but I'm fluent",Europe,Science or tech,90,60,50,30,10,95,30,40,3,6,6,1,2,5-15 minutes,About a week,This week,3-6 months,Rarely,retained
+21,18-24,"No, but I'm fluent",Europe,Business,50,85,70,30,10,99,35,40,2,4,3,1,3,Within 5 minutes,2-3 days,This week,1-3 months,Rarely,retained
+22,25-34,"No, but I'm fluent",Europe,Business,50,80,90,40,0,99,30,25,2,5,5,1,1,Within 5 minutes,2-3 days,"No idea, maybe never",1-4 weeks,Sometimes,retained
+23,18-24,"No, but I'm fluent",Europe,Business,70,80,90,50,30,95,60,55,3,5,7,1,3,5-15 minutes,About a week,This afternoon or evening,1-4 weeks,Often,retained
+24,18-24,Yes,Europe,Business,90,60,70,20,10,99,55,60,2,3,7,2,6,5-15 minutes,1-2 weeks,Within an hour,1-3 months,Rarely,retained
+25,18-24,"No, but I'm fluent",Asia,Humanities or arts,40,30,55,20,10,80,20,40,4,6,6,2,5,5-15 minutes,About a week,"No idea, maybe never",6-12 months,Rarely,retained
+26,45-54,Yes,Europe,Other,60,75,70,35,90,92,25,65,2,2,8,1,2,5-15 minutes,About a week,This afternoon or evening,1-3 months,Rarely,retained
+27,18-24,"No, but I'm fluent",Other,Student (undecided),60,75,60,50,60,90,60,80,3,4,8,1,3,Within 5 minutes,2-3 days,"No idea, maybe never",3-6 months,Very often,retained
+28,18-24,Yes,North America,Business,80,70,85,50,20,95,15,30,5,6,7,2,5,5-15 minutes,2-3 days,This afternoon or evening,1-3 months,Rarely,retained
+29,18-24,Yes,Europe,Other,70,70,80,55,70,85,60,60,3,3,7,2,4,5-15 minutes,2-3 days,This afternoon or evening,1-3 months,Sometimes,retained
+30,18-24,"No, but I'm fluent",Asia,Humanities or arts,50,80,95,50,30,60,60,70,4,6,7,1,5,5-15 minutes,2-3 days,"No idea, maybe never",1-4 weeks,Often,excluded_inverted_scale
+31,18-24,Yes,North America,Business,75,60,50,30,40,95,20,30,3,6,7,1,2,5-15 minutes,2-3 days,This week,1-3 months,Sometimes,retained
+32,35-44,"No, but I'm fluent",Europe,Other,75,80,60,40,25,95,15,30,4,5,5,0,0,15-30 minutes,About a week,This afternoon or evening,1-3 months,Sometimes,retained
+33,18-24,Yes,Asia,Student (undecided),75,70,80,50,25,95,15,35,4,4,7,3,2,Within 5 minutes,2-3 days,This afternoon or evening,1-3 months,Sometimes,retained
+34,45-54,No,Other,Other,2,2,44,11,22,34,78,46,5,3,5,7,7,30-60 minutes,About a week,Tomorrow,1-2 years,Sometimes,excluded_inverted_scale
+35,35-44,No,Europe,Business,80,30,90,50,10,99,10,40,4,3,3,2,3,5-15 minutes,2-3 days,This week,1-4 weeks,Sometimes,retained
+36,25-34,"No, but I'm fluent",Europe,Other,70,40,60,10,80,90,40,60,3,2,5,2,3,15-30 minutes,1-2 weeks,Tomorrow,3-6 months,Often,retained
+37,18-24,"No, but I'm fluent",Asia,Humanities or arts,50,85,70,40,10,60,55,40,4,6,7,2,4,15-30 minutes,Within a day,This afternoon or evening,Days,Sometimes,retained
+38,18-24,"No, but I'm fluent",Europe,Humanities or arts,50,80,95,50,30,90,45,60,3,5,7,2,3,Within 5 minutes,About a week,This afternoon or evening,1-4 weeks,Often,retained
+39,18-24,"No, but I'm fluent",Other,Business,50,60,60,40,10,90,20,50,6,8+,7,2,3,5-15 minutes,2-3 days,This afternoon or evening,3-6 months,Sometimes,retained
