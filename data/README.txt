@@ -1,24 +1,16 @@
-# Same Words, Different Numbers?
+DATA PACKAGE - vague-words pilot study
+Snapshot: 39 survey responses received 9-14 Dec 2026; 34 retained after the reliability screen.
 
-A pilot study of how people and four large language models (ChatGPT, Gemini, Grok, Claude) interpret vague probability and time words such as "probably", "soon" and "later".
+Files
+human_responses_anonymized.csv   One row per respondent (39). No names, emails or timestamps. Free-text fields (most annoying word, comments) removed.
+                                 reliability_flag = 'retained' (34 rows) or 'excluded_inverted_scale' (5 rows: 'almost certain' rated <= 'slight chance').
+                                 Columns starting p_ = probability percent (0-100); t_ = time items (multiple choice); q_ and f_ = quantity/frequency items (collected, not analyzed in the paper).
+llm_probability_runs.csv         4 models x 10 fresh-chat sessions; integer percent for the 8 probability sentences (run on 10-11 Dec 2026).
+llm_time_runs.csv                4 models x 10 fresh-chat sessions; option chosen for the 4 time items (run on 14-15 Dec 2026).
 
-**Repository:** https://github.com/Saumyaaaaa/vague-words-human-vs-llm-pilot
+Methods notes
+- Statistics: median and IQR (linear-interpolation quartiles, same as the spreadsheet QUARTILE function). No inferential tests (sample too small).
+- LLMs were used through public web chat interfaces with default settings. Model versions and generation settings were not recorded.
+- The exact prompts are in prompts.md and the survey wording is in survey_questions.md (repository root).
 
-**Status:** independent pilot study. Not peer-reviewed. Written in IEEE style.
-
-## Contents
-- `paper/` - the paper (PDF and Word)
-- `data/` - anonymized survey responses and LLM outputs (see `data/README.txt`)
-- `prompts.md` - the exact prompts given to the LLMs
-- `survey_questions.md` - the survey wording
-
-## Summary
-- Survey: 39 responses received 9-14 Dec 2026; 34 retained after a reliability screen
-- LLMs: 4 models x 10 fresh-chat sessions for each of two prompts (10-15 Dec 2026)
-- Limitations: small, self-selected sample; model versions and settings not recorded
-
-## License
-Paper and data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
-
-## Cite
-Neupane, S. (2026). Same Words, Different Numbers? A Pilot Comparison of How People and Large Language Models Interpret Vague Probability and Time Expressions. [Add Zenodo DOI link here after your first release]
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
