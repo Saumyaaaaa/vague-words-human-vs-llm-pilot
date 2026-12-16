@@ -2,7 +2,7 @@
 
 Anonymous Google Form, adults (18+), about 5 minutes. No names or emails collected.
 
-Introductory text shown to respondents: [paste the description from your Google Form here]
+Introductory text shown to respondents: "I'm a student researching how different people interpret vague everyday words like 'probably' and 'soon'. There are no right or wrong answers, so go with your gut feeling. It takes about 5 minutes, is anonymous, and asks for no names or emails. Results will be shared publicly. You must be 18 or older to participate."
 
 ## About you (optional)
 1. Age range
