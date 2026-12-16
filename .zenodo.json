@@ -1,0 +1,13 @@
+{
+  "title": "Same Words, Different Numbers? A Pilot Comparison of How People and Large Language Models Interpret Vague Probability and Time Expressions",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>This record contains a pilot study of how people and four large language models (ChatGPT, Gemini, Grok and Claude) interpret vague probability and time words such as \"probably\", \"soon\" and \"later\". It includes the paper (written in IEEE style), anonymized responses from an online survey (39 responses received 9–14 December 2026, of which 34 were retained after a reliability screen), outputs from 4 models × 10 fresh chat sessions × 2 prompts (10–15 December 2026), the exact prompts, and the survey wording.</p><p>This is an independent pilot study based on a small, self-selected sample and has not been peer-reviewed.</p>",
+  "creators": [
+    {"name": "Neupane, Saumya"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["vague language", "verbal probability", "large language models", "pragmatics", "survey", "pilot study"]
+}
