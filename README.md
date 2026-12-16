@@ -16,7 +16,7 @@ Independent, non-peer-reviewed pilot study report and research data package comp
 
 ## Citation & Data Availability
 - **Repository:** https://github.com/Saumyaaaaa/vague-words-human-vs-llm-pilot
-- **Zenodo DOI:** `[Add Zenodo DOI link after v1.0.0 release]`
+- **Zenodo DOI:** `[https://doi.org/10.5281/zenodo.25282956]`
 
 ## License
 This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0). See `LICENSE` for details.
